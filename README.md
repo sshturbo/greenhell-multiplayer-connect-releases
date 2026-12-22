@@ -4,25 +4,27 @@ Mod independente para a edição Steam de **Green Hell** no PC. Acrescenta a op�
 
 Durante a partida dedicada, o canto superior direito mostra apenas **greenhell-multiplayer-connect**. Pressione **F9** para ocultar ou mostrar o nome e **F10** para sair da sessão.
 
-A **prévia 0.7.9** acompanha o servidor Rust **0.7.9-rc.1**. O modo Survival privado ganhou persistência de personagem, socorro, combate e saque compartilhado. A recuperação de recompensas, os materiais de missões, as descobertas e o estado de cenários fazem parte de testes opcionais. Esses pilotos vêm desligados. A integração com o inventário, a fabricação, o cozimento, as construções e a campanha ainda é parcial.
+A **prévia 0.7.10** corrige a persistência de frutas, castanhas e cogumelos selecionados na mochila em servidores abertos de vinte vagas (GHMP2). Antes de instalar, confirme que o administrador atualizou o servidor para 0.7.10-rc.1. Use a mesma conta, o mesmo domínio e a mesma porta ao voltar. Prefira sair por F10 e aguardar o menu. Uma coleta sem confirmação do servidor pode se perder.
+
+A correção vale para as próximas coletas. Ela não reconstitui itens que ficaram apenas no cliente antigo. A sincronização de recipientes, fabricação, cozimento, construções e campanha continua parcial.
 
 **Antes de atualizar**, faça uma cópia do mundo, das configurações e dos perfis. Peça ao administrador que atualize o servidor de teste junto com todos os PCs. A migração do mundo para vinte vagas altera o formato dos dados. Reverter só o instalador não restaura o mundo.
 
 ## Downloads
 
-**[Baixar o instalador v0.7.9 para Windows ou Linux](https://github.com/sshturbo/greenhell-multiplayer-connect-releases/releases/tag/v0.7.9)**
+**[Baixar o instalador v0.7.10 para Windows ou Linux](https://github.com/sshturbo/greenhell-multiplayer-connect-releases/releases/tag/v0.7.10)**
 
 | Plataforma | Download | Requisito do instalador |
 | --- | --- | --- |
-| Windows x64 | [GHMC-0.7.9-Windows-x64.exe](https://github.com/sshturbo/greenhell-multiplayer-connect-releases/releases/download/v0.7.9/GHMC-0.7.9-Windows-x64.exe) | .NET Framework 4.6 ou superior |
-| Linux x86_64 com Proton | [GHMC-0.7.9-Linux-x86_64.tar.gz](https://github.com/sshturbo/greenhell-multiplayer-connect-releases/releases/download/v0.7.9/GHMC-0.7.9-Linux-x86_64.tar.gz) | Zenity para a janela gráfica |
+| Windows x64 | [GHMC-0.7.10-Windows-x64.exe](https://github.com/sshturbo/greenhell-multiplayer-connect-releases/releases/download/v0.7.10/GHMC-0.7.10-Windows-x64.exe) | .NET Framework 4.6 ou superior |
+| Linux x86_64 com Proton | [GHMC-0.7.10-Linux-x86_64.tar.gz](https://github.com/sshturbo/greenhell-multiplayer-connect-releases/releases/download/v0.7.10/GHMC-0.7.10-Linux-x86_64.tar.gz) | Zenity para a janela gráfica |
 
 Os instaladores contêm apenas o cliente para PC. O administrador hospeda o mundo Rust separadamente. Os jogadores entram pelo endereço informado, sem instalar um servidor no próprio computador.
 
 ## Como instalar
 
 1. Abra o Green Hell pela Steam pelo menos uma vez e feche o jogo. Use a versão **2.9.5**, build Steam **21698250**, interna **114117**.
-2. Baixe o arquivo do seu sistema e confira o SHA-256 das [notas da versão](https://github.com/sshturbo/greenhell-multiplayer-connect-releases/releases/tag/v0.7.9). Os instaladores desta prévia ainda não têm assinatura digital.
+2. Baixe o arquivo do seu sistema e confira o SHA-256 das [notas da versão](https://github.com/sshturbo/greenhell-multiplayer-connect-releases/releases/tag/v0.7.10). Os instaladores desta prévia ainda não têm assinatura digital.
 3. No **Windows**, execute o arquivo `.exe`. No **Linux**, extraia o `.tar.gz` e abra `Instalar-GHMC`.
 4. Confira a pasta do Green Hell e escolha **Instalar**. Se o BepInEx estiver ausente, autorize o download na própria janela. Aguarde a confirmação de que a instalação terminou.
 5. Abra o jogo pela Steam normalmente. O instalador Linux configura o carregamento de `winhttp` para `GH.exe` no Proton. Não é preciso alterar os parâmetros de inicialização.
@@ -47,7 +49,7 @@ Na pasta extraída do Linux, use `./Instalar-GHMC --install --with-bepinex` para
 **Windows PowerShell**
 
 ```powershell
-.\GHMC-0.7.9-Windows-x64.exe --install --with-bepinex --bepinex-zip ".\BepInEx_win_x64_5.4.23.6.zip"
+.\GHMC-0.7.10-Windows-x64.exe --install --with-bepinex --bepinex-zip ".\BepInEx_win_x64_5.4.23.6.zip"
 ```
 
 O SHA-256 esperado do ZIP é `6c57a714a892efb4e9e1fef63d608a3391f30ec984031c465404e4ee381a0755`. O instalador recusa arquivos diferentes. O comando `--check` apenas verifica a instalação.
