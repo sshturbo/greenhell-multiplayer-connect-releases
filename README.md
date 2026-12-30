@@ -22,19 +22,19 @@ A atualização não reconstitui itens que ficaram apenas no cliente antigo. A s
 
 ## Downloads
 
-**[Baixar o instalador v0.7.19 para Windows ou Linux](https://github.com/sshturbo/greenhell-multiplayer-connect-releases/releases/tag/v0.7.19)**
+**[Baixar o instalador v0.7.19 para Windows ou Linux](https://github.com/sshturbo/greenhell-multiplayer-connect-releases/releases/tag/v0.7.19-installer.2)**
 
 | Plataforma | Download | Requisito do instalador |
 | --- | --- | --- |
-| Windows x64 | [GHMC-0.7.19-Windows-x64.exe](https://github.com/sshturbo/greenhell-multiplayer-connect-releases/releases/download/v0.7.19/GHMC-0.7.19-Windows-x64.exe) | .NET Framework 4.6 ou superior |
-| Linux x86_64 com Proton | [GHMC-0.7.19-Linux-x86_64.tar.gz](https://github.com/sshturbo/greenhell-multiplayer-connect-releases/releases/download/v0.7.19/GHMC-0.7.19-Linux-x86_64.tar.gz) | Zenity para a janela gráfica |
+| Windows x64 | [GHMC-0.7.19-Windows-x64.exe](https://github.com/sshturbo/greenhell-multiplayer-connect-releases/releases/download/v0.7.19-installer.2/GHMC-0.7.19-Windows-x64.exe) | .NET Framework 4.6 ou superior |
+| Linux x86_64 com Proton | [GHMC-0.7.19-Linux-x86_64.tar.gz](https://github.com/sshturbo/greenhell-multiplayer-connect-releases/releases/download/v0.7.19-installer.2/GHMC-0.7.19-Linux-x86_64.tar.gz) | Zenity para a janela gráfica |
 
 Os instaladores contêm apenas o cliente para PC. O administrador hospeda o mundo Rust separadamente. Os jogadores entram pelo endereço informado, sem instalar um servidor no próprio computador.
 
 ## Como instalar
 
 1. Abra o Green Hell pela Steam pelo menos uma vez e feche o jogo. Use a versão **2.9.5**, build Steam **21698250**, interna **114117**.
-2. Baixe o arquivo do seu sistema e confira o SHA-256 das [notas da versão](https://github.com/sshturbo/greenhell-multiplayer-connect-releases/releases/tag/v0.7.19). Os instaladores desta prévia ainda não têm assinatura digital.
+2. Baixe o arquivo do seu sistema e confira o SHA-256 das [notas da versão](https://github.com/sshturbo/greenhell-multiplayer-connect-releases/releases/tag/v0.7.19-installer.2). Os instaladores desta prévia ainda não têm assinatura digital.
 3. No **Windows**, execute o arquivo `.exe`. No **Linux**, extraia o `.tar.gz` e abra `Instalar-GHMC`.
 4. Confira a pasta do Green Hell e escolha **Instalar**. Se o BepInEx estiver ausente, autorize o download na própria janela. Aguarde a confirmação de que a instalação terminou.
 5. Abra o jogo pela Steam normalmente. O instalador Linux configura o carregamento de `winhttp` para `GH.exe` no Proton. Não é preciso alterar os parâmetros de inicialização.
