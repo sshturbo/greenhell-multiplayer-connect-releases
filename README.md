@@ -6,7 +6,11 @@ Durante a partida dedicada, o canto superior direito mostra apenas **greenhell-m
 
 O navegador de servidores atualiza o ping e a ocupação a cada cinco segundos em Públicos, Favoritos e Recentes. A conexão direta usa o nome e a visibilidade confirmados pelo servidor. Salvar um endereço em Privados não altera a visibilidade da sala.
 
-A **versão 0.7.21** volta a criar os animais nas salas abertas e avisa por que um item não foi coletado. Essas duas mudanças ainda precisam de validação em partida. Ela já vem com a lista de servidores públicos configurada. Quem instala pela primeira vez vê os servidores na aba **Públicos** sem editar arquivos. Se você configurou outro endereço em `Directory.Endpoint`, ele é mantido.
+A **versão 0.7.23** corrige a coleta da pedra grande e a abertura de baús quando a conexão está lenta, e mostra na tela por que um item não foi coletado. Os animais voltaram na 0.7.21. Essas mudanças ainda precisam de validação em partida. A lista de servidores públicos já vem configurada. Quem instala pela primeira vez vê os servidores na aba **Públicos** sem editar arquivos. Se você configurou outro endereço em `Directory.Endpoint`, ele é mantido.
+
+A partir desta versão, o próprio jogo avisa quando sai uma atualização do mod, pergunta se você quer baixar e reinicia no final. [Veja como funciona](#atualizar-ou-remover).
+
+O mod também envia o registro dele ao servidor em que você joga. [Veja o que é enviado](#o-que-o-mod-envia-ao-servidor).
 
 O navegador mostra PvE ou PvP nos detalhes da sala. Em uma sala PvE compatível, pressione **F11** para criar um grupo, responder a convites e escolher quem pode usar, editar ou destruir suas construções.
 
@@ -14,7 +18,7 @@ O servidor salva vida, energia, hidratação, nutrientes, sanidade, doenças e f
 
 Coletar um cogumelo pode revelar a ficha sem mostrar todos os efeitos. O caderno preserva separadamente as descobertas de consumo, identificação e fervura. O próprio jogo decide o que mostrar.
 
-Use o servidor 0.7.19-rc.1 com o plugin 0.7.21 em todos os PCs. Faça backup completo com a sala vazia e atualize primeiro o servidor. Um mundo usado nesta prévia não abre em um servidor anterior. O novo formato exige restaurar o backup completo e os binários anteriores para reverter. Uma queda pode perder as mudanças de saúde posteriores ao último envio confirmado.
+Use o servidor 0.7.20-rc.1 com o plugin 0.7.23 em todos os PCs. O plugin também entra em servidores 0.7.19. Faça backup completo com a sala vazia e atualize primeiro o servidor. Um mundo usado nesta prévia não abre em um servidor anterior. O novo formato exige restaurar o backup completo e os binários anteriores para reverter. Uma queda pode perder as mudanças de saúde posteriores ao último envio confirmado.
 
 Use a mesma conta, domínio e porta ao voltar. Para abrir o mapa, primeiro encontre uma página no jogo.
 
@@ -24,19 +28,19 @@ A atualização não reconstitui itens que ficaram apenas no cliente antigo. A s
 
 ## Downloads
 
-**[Baixar o instalador v0.7.21 para Windows ou Linux](https://github.com/sshturbo/greenhell-multiplayer-connect-releases/releases/tag/v0.7.21)**
+**[Baixar o instalador v0.7.23 para Windows ou Linux](https://github.com/sshturbo/greenhell-multiplayer-connect-releases/releases/tag/v0.7.23)**
 
 | Plataforma | Download | Requisito do instalador |
 | --- | --- | --- |
-| Windows x64 | [GHMC-0.7.21-Windows-x64.exe](https://github.com/sshturbo/greenhell-multiplayer-connect-releases/releases/download/v0.7.21/GHMC-0.7.21-Windows-x64.exe) | .NET Framework 4.6 ou superior |
-| Linux x86_64 com Proton | [GHMC-0.7.21-Linux-x86_64.tar.gz](https://github.com/sshturbo/greenhell-multiplayer-connect-releases/releases/download/v0.7.21/GHMC-0.7.21-Linux-x86_64.tar.gz) | Zenity para a janela gráfica |
+| Windows x64 | [GHMC-0.7.23-Windows-x64.exe](https://github.com/sshturbo/greenhell-multiplayer-connect-releases/releases/download/v0.7.23/GHMC-0.7.23-Windows-x64.exe) | .NET Framework 4.6 ou superior |
+| Linux x86_64 com Proton | [GHMC-0.7.23-Linux-x86_64.tar.gz](https://github.com/sshturbo/greenhell-multiplayer-connect-releases/releases/download/v0.7.23/GHMC-0.7.23-Linux-x86_64.tar.gz) | Zenity para a janela gráfica |
 
 Os instaladores contêm apenas o cliente para PC. O administrador hospeda o mundo Rust separadamente. Os jogadores entram pelo endereço informado, sem instalar um servidor no próprio computador.
 
 ## Como instalar
 
 1. Abra o Green Hell pela Steam pelo menos uma vez e feche o jogo. Use a versão **2.9.5**, build Steam **21698250**, interna **114117**.
-2. Baixe o arquivo do seu sistema e confira o SHA-256 das [notas da versão](https://github.com/sshturbo/greenhell-multiplayer-connect-releases/releases/tag/v0.7.21). Os instaladores desta prévia ainda não têm assinatura digital.
+2. Baixe o arquivo do seu sistema e confira o SHA-256 das [notas da versão](https://github.com/sshturbo/greenhell-multiplayer-connect-releases/releases/tag/v0.7.23). Os instaladores desta prévia ainda não têm assinatura digital.
 3. No **Windows**, execute o arquivo `.exe`. No **Linux**, extraia o `.tar.gz` e abra `Instalar-GHMC`.
 4. Confira a pasta do Green Hell e escolha **Instalar**. Se o BepInEx estiver ausente, autorize o download na própria janela. Aguarde a confirmação de que a instalação terminou.
 5. Abra o jogo pela Steam normalmente. O instalador Linux configura o carregamento de `winhttp` para `GH.exe` no Proton. Não é preciso alterar os parâmetros de inicialização.
@@ -61,7 +65,7 @@ Na pasta extraída do Linux, use `./Instalar-GHMC --install --with-bepinex` para
 **Windows PowerShell**
 
 ```powershell
-.\GHMC-0.7.21-Windows-x64.exe --install --with-bepinex --bepinex-zip ".\BepInEx_win_x64_5.4.23.6.zip"
+.\GHMC-0.7.23-Windows-x64.exe --install --with-bepinex --bepinex-zip ".\BepInEx_win_x64_5.4.23.6.zip"
 ```
 
 O SHA-256 esperado do ZIP é `6c57a714a892efb4e9e1fef63d608a3391f30ec984031c465404e4ee381a0755`. O instalador recusa arquivos diferentes. O comando `--check` apenas verifica a instalação.
@@ -89,7 +93,15 @@ A conta Steam identifica o personagem no servidor local. A conexão requer a ses
 
 ## Atualizar ou remover
 
-Feche o jogo e abra o instalador outra vez. **Instalar** atualiza versões anteriores reconhecidas e guarda uma cópia em `BepInEx/.ghmc-backups`. **Reverter atualização** no Windows ou **Restaurar versão anterior** no Linux recupera a cópia verificada. **Remover** retira o plugin desta versão de `BepInEx/plugins`. O carregador, seus arquivos de configuração, outros mods e os saves são preservados.
+**Pelo jogo.** Uma vez por abertura, o mod procura uma versão nova no GitHub. Se houver, o menu principal pergunta se você quer baixar. Nada é baixado sem a sua confirmação. O arquivo só é aceito com a assinatura do autor do mod. No final, o jogo reinicia sozinho. Se ele não abrir de novo, abra pela Steam. A versão nova já está instalada. Para desligar a procura, use `Check = false` em `[Updates]`, no arquivo `BepInEx/config/local.greenhell.multiplayerconnect.cfg`.
+
+**Pelo instalador.** Quem usa a versão 0.7.22 ou anterior precisa instalar esta manualmente uma vez. Feche o jogo e abra o instalador outra vez. **Instalar** atualiza versões anteriores reconhecidas e guarda uma cópia em `BepInEx/.ghmc-backups`. **Reverter atualização** no Windows ou **Restaurar versão anterior** no Linux recupera a cópia verificada. **Remover** retira o plugin desta versão de `BepInEx/plugins`. O carregador, seus arquivos de configuração, outros mods e os saves são preservados.
+
+## O que o mod envia ao servidor
+
+Em servidores 0.7.20-rc.1 ou mais novos, o mod envia ao servidor as linhas que ele escreve em `BepInEx/LogOutput.log`, os erros do jogo, a posição do personagem, o ping e o tamanho da fila de pedidos. O dono do servidor vê esses dados no painel, e o servidor os guarda por até sete dias. Um aviso aparece na tela durante a entrada. As linhas de outros mods não são enviadas, exceto erros. Antes do envio, o mod oculta nomes de usuário em pastas, SteamIDs, endereços IP, senhas e chaves.
+
+Para não enviar, use `SendLogToServer = false` em `[Diagnostics]`, no arquivo `BepInEx/config/local.greenhell.multiplayerconnect.cfg`, e reinicie o jogo. O servidor continua recebendo a posição, que faz parte da partida.
 
 ## Sobre esta distribuição
 
